@@ -14,7 +14,7 @@
 
 | 方式 | 说明 |
 | --- | --- |
-| **App Store（美区）** | [车影IPTV · App Store](https://apps.apple.com/us/app/%E8%BD%A6%E5%BD%B1iptv/id6838970147) — 正式版已上架（$4.99）， bundle id `com.eeuse.cheying` |
+| **App Store（美区）** | [车影IPTV · App Store](https://apps.apple.com/us/app/%E8%BD%A6%E5%BD%B1iptv/id6838970147) — 正式版已上架（$4.99） |
 | **TestFlight 测试** | [点击加入测试](https://testflight.apple.com/join/rh8SVECj)（**限 100 人**，满员后需等官方扩容） |
 | **演示播放列表** | [cheying-demo.m3u8](https://raw.githubusercontent.com/huigege886/cheying-demo/main/cheying-demo.m3u8) — 审核/体验用的公开测试源，含 Apple、Mux、Google 等公开示例流 |
 
