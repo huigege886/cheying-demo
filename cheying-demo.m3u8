@@ -9,3 +9,5 @@ https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tear
 https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8
 #EXTINF:-1 tvg-id="test5" tvg-logo="" group-title="Demo 测试源",PTS Shift (Mux)
 https://test-streams.mux.dev/pts_shift/master.m3u8
+#EXTINF:-1 tvg-id="cheying-ad" tvg-logo="" group-title="广告演示",车影广告 · 炫酷版
+https://raw.githubusercontent.com/huigege886/cheying-demo/main/cheying-ad.mp4
