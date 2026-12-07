@@ -1,0 +1,48 @@
+name: 每日直播源清洗
+
+on:
+  schedule:
+    # UTC 00:17 = 北京时间 08:17（避开整点高峰）
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 拉取上游并并发测活，生成干净源
+        run: |
+          python3 clean_iptv.py \
+            -i https://live.zbds.top/tv/iptv4.txt \
+            -o cheying-clean.m3u \
+            --min-keep 100
+
+      - name: 校验产物
+        run: |
+          test -s cheying-clean.m3u
+          echo "频道数: $(grep -c ',' cheying-clean.m3u)"
+          head -5 cheying-clean.m3u
+
+      - name: 提交回仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cheying-clean.m3u
+          if git diff --cached --quiet; then
+            echo "本次结果无变化，跳过提交"
+          else
+            git commit -m "chore: 每日自动更新干净直播源 [$(date -u +%Y-%m-%d)]"
+            git push
+          fi
