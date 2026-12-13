@@ -22,12 +22,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 多源合并，只留央视/卫视/地方国内台，并发测 TTFB 生成 <=100ms 干净源
+      - name: 拉取新上游，只留央视/卫视/地方国内台，剔除失效线路生成干净源
         run: |
           python3 clean_iptv.py \
             -o cheying-clean.m3u \
-            --max-latency 100 \
-            --min-keep 60
+            --min-keep 100
 
       - name: 校验产物
         run: |
