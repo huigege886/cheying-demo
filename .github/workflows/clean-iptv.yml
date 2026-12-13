@@ -22,11 +22,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 拉取上游并并发测活，生成干净源
+      - name: 拉取上游并并发测 TTFB，生成又快又干净的源
         run: |
           python3 clean_iptv.py \
             -i https://live.zbds.top/tv/iptv4.txt \
             -o cheying-clean.m3u \
+            --max-latency 1500 \
             --min-keep 100
 
       - name: 校验产物
