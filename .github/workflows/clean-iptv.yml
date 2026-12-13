@@ -22,13 +22,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 拉取上游并并发测 TTFB，生成又快又干净的源
+      - name: 多源合并，只留央视/卫视/地方国内台，并发测 TTFB 生成 <=100ms 干净源
         run: |
           python3 clean_iptv.py \
-            -i https://live.zbds.top/tv/iptv4.txt \
             -o cheying-clean.m3u \
-            --max-latency 1500 \
-            --min-keep 100
+            --max-latency 100 \
+            --min-keep 60
 
       - name: 校验产物
         run: |
