@@ -142,7 +142,9 @@ def normalize_name(name: str, group: str) -> str:
 def classify(name: str, group: str):
     """归一到三国内分组；非国内台返回 None。"""
     if "央卫视频道" in group:                       # 🇨🇳央卫视频道❶❷❸
-        if re.match(r"^(CCTV|CGTN|CETV)", name, re.I):
+        if re.match(r"^CETV", name, re.I):
+            return None                              # 中国教育台 CETV 剔除
+        if re.match(r"^(CCTV|CGTN)", name, re.I):
             return "央视频道"
         if "卫视" in name:
             return "卫视频道"

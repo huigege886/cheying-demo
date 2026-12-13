@@ -1,14 +1,11 @@
 #EXTM3U
 # 每日自动剔除失效线路生成，仅保留央视/卫视/地方国内台，来源 iptv.445569.xyz/live.m3u
-# 生成时间(北京时间): 2026-12-14 05:57:35  频道 526  线路 595  延迟 不限(已剔失效)  线路保持源顺序
+# 生成时间(北京时间): 2026-12-14 06:01:28  频道 523  线路 592  延迟 不限(已剔失效)  线路保持源顺序
 央视频道,#genre#
 CCTV1,http://mg.cttv.vip/migu.php?pid=608807420
 CCTV1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-CETV1,http://8.137.121.66:20241/923287154
 CCTV2,http://mg.cttv.vip/migu.php?pid=631780532
 CCTV2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-CETV2,http://8.137.121.66:20241/923287211
-CCTV3,http://mg.cttv.vip/migu.php?pid=624878271
 CCTV3,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 CCTV4,http://8.137.121.66:20241/608807419
 CCTV4,http://8.137.121.66:20241/608807416
@@ -16,7 +13,6 @@ CCTV4,http://mg.cttv.vip/migu.php?pid=631780421
 CCTV4,http://mg.cttv.vip/migu.php?pid=608807419
 CCTV4,http://mg.cttv.vip/migu.php?pid=608807416
 CCTV4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-CETV4,http://8.137.121.66:20241/923287339
 CCTV5,http://mg.cttv.vip/migu.php?pid=641886683
 CCTV5,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 CCTV5+,http://mg.cttv.vip/migu.php?pid=641886773
@@ -102,6 +98,7 @@ CGTN阿拉伯语,http://mg.cttv.vip/migu.php?pid=609154345
 江苏卫视,http://8.137.121.66:20241/623899368
 江苏卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
 江西卫视,http://8.137.121.66:20241/783847495
+江西卫视,http://mg.cttv.vip/migu.php?pid=783847495
 江西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 河北卫视,http://8.137.121.66:20241/962042070
 河北卫视,http://mg.cttv.vip/migu.php?pid=962042070
@@ -290,7 +287,6 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 宣汉综合,http://livexuanhan.chinamcache.com/live/push1.m3u8
 富裕综合,http://221.209.44.174:1980/hls/1001.m3u8
 富顺综合,http://pili-live-hls.145.i2863.com/i2863-145/live_145_906964.m3u8
-察隅电视台,http://file.chayutv.com/nmip-media/channellive/channel105276/playlist.m3u8
 尚志综合,https://rmplive.hljtv.com/live/shangzhi.m3u8
 屯留综合频道,https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
 山东体育休闲,http://144.123.165.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -301,7 +297,6 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 峨边电视台,http://applive.iebrmt.cn/live/ls1.m3u8?txSecret=c9d94de7720d19569051c533a7ec43a9&txTime=8375D652
 崇州综合频道,https://livesec.mudu.tv/watch/x6h90s.m3u8?auth_key=1718591057-413387-0-d86b69d055411656b69ef6be0fc89497
 崇明电视台,https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617
-崇阳新闻综合,http://61.184.176.248:10500/live/live.m3u8
 嵊州新闻综合,https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 左云电视台,https://wu31afbh.live.sxmty.com/live/hls/c5a0ebd3e73b4c4cbc91ea3b9abf1f54/51859030f2384070bf5bedce43126f6b-1.m3u8
 巴南综合频道,http://live.cqbntv.com/bnmc/tv0709.m3u8
@@ -379,6 +374,8 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 桐庐综合频道,https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw
 桦南综合,https://rmplive.hljtv.com/live/huanan.m3u8
 桦甸综合,http://stream10.jlntv.cn/huadian/sd/live.m3u8
+梧州教育生活,http://live.wuzhourm.cn/jysh/index.m3u8
+梧州新闻综合,http://live.wuzhourm.cn/xwzh/index.m3u8
 梨树综合,http://stream6.jlntv.cn/ls/playlist.m3u8
 榆树综合频道,http://stream11.jlntv.cn/yushuds/sd/live.m3u8
 横州新闻综合,http://live.nnnews.net/video/s10004-hzstv-hd/index.m3u8
