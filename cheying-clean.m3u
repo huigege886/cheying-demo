@@ -1,6 +1,6 @@
 #EXTM3U
 # 每日自动剔除失效线路生成，仅保留央视/卫视/地方国内台，来源 iptv.445569.xyz/live.m3u
-# 生成时间(北京时间): 2026-12-22 14:41:54  频道 387  线路 388  延迟 不限(已剔失效)  线路保持源顺序
+# 生成时间(北京时间): 2026-12-23 13:57:29  频道 380  线路 381  延迟 不限(已剔失效)  线路保持源顺序
 央视频道,#genre#
 CCTV1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 CCTV2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
@@ -87,10 +87,10 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 井研综合频道,http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 亳州农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 亳州综合频道,http://zbbf2.ahbztv.com/live/416.m3u8
+仁寿综合,https://play.scrstv.com.cn/TV/xwzh.m3u8?auth_key=1724660870-0-0-a245e661caf0188f84e8e486754a80ce
 伊通综合,http://stream6.jlntv.cn/yt/playlist.m3u8
 会东综合,http://exfile.schdxww.com/nmip-media/channellive/channel100055/playlist.m3u8
 余杭未来E频道,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
-余杭综合频道,https://29371.hlsplay.aodianyun.com/lms_29371/slow_channel_master_seat_1445826801.m3u8?auth_key=3300411293-0-0-273f15e1d217965ba192be222ea38b2d&extra_key=V8uEmh_EXr1eVHhCsqQdCb2KQpy3kbF4Lfrf1S8rAZfBbea83rMZ6uqfZL74iDr9sfX_YL2E_25HrvU_mbtZh3ifdtd3R0IP_tWpoeTaMP3EUgp-m3whWwmoBhHzmq7QlJkExjuwjfwj_lLUpyUtp6oiMrocqaUoGIgnjsNh9WM
 信丰综合频道,https://play-a2.quklive.com/live/1761874123034214.m3u8
 公主岭综合,http://stream5.jlntv.cn/gzl/sd/live.m3u8
 兴安新闻综合,http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
@@ -140,7 +140,6 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 嘉佳卡通,http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 嘉兴新闻综合,https://ali-xwl.cztv.com/live/jiaxingds.m3u8
 嘉善新闻综合,https://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
-嘉鱼新闻综合,https://jiayu-live21.cjyun.org/10131/s10131-jyzh.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90997969c48171e39b738519231accac
 四川科教频道,http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 四平新闻综合,http://stream2.jlntv.cn/sptv/sd/live.m3u8
 固镇综合,http://www.guzhenm.com:7001/hls/hd-live.m3u8
@@ -167,7 +166,6 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 宝兴综合,https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 宝鸡新闻综合,http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226038/index.m3u8
 富裕综合,http://221.209.44.174:1980/hls/1001.m3u8
-富顺综合,http://pili-live-hls.145.i2863.com/i2863-145/live_145_906964.m3u8
 屯留综合频道,https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
 山东体育休闲,http://144.123.165.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 山东少儿,http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -198,7 +196,6 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 广安新闻综合,http://live1.gatv.com.cn:85/live/XWZH.m3u8
 广德新闻综合,https://live.gdtv.ah.cn/live/newsTV.m3u8
 廉江综合,http://183.239.248.218:8181/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
-延庆电视台,https://videoplaynew.yanqingrmzx.com/yq/ds.m3u8
 延边朝鲜语综合,https://srs.iyb983.cn/video/ybtv1/index.m3u8
 延边汉语综合,https://srs.iyb983.cn/video/ybtv2/index.m3u8
 开州综合,https://yypull.cbg.cn/applive/kzpd02/playlist.m3u8
@@ -211,14 +208,12 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 德格综合,http://dgfile.ganzitv.com/nmip-media/channellive/channel101955/playlist.m3u8
 忠县综合频道,https://yypull.cbg.cn/applive/zxtv2/playlist.m3u8
 快乐垂钓,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/KLCDMPP360.m3u8
-怀仁综合频道,http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8
 恩施文旅,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
 恩施综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3343948639-0-0-2013033e7387b223462cf589f42165be&extra_key=4dFR5nbE7e2wlPVt9fGW3I9dMs_6vOMmMulksfXRVMRZ3McWXFl1B_KcjKTbOtI9v7tGfC2nyigdP5WWERhRbM_nvplj2wnihrjeodS3JaBXawhq5XkOojpCQYLTbZhvBqhEhsWBDE8UyWGd-NcD3diruTU0EWem6iYqOFvYAhE
 成都高新电视,https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
 扶余综合,http://stream6.jlntv.cn/fy/playlist.m3u8
 新余公共频道,http://175.178.86.156:8001/hls/EjS3mAHmjLkHp_QRbjPFmrHrjM3zm2rsa/playlist.m3u8
 新余新闻综合,http://175.178.86.156:8001/hls/w_MGyzT4AuoD4I3TRAoQxjGRQwg74r0M/playlist.m3u8
-新昌新闻频道,http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=4822776050-0-0-4962c7b74dc899703bfbba3439ce0fe2&extra_key=2vtD8BdG6zU_tdWMbQ3NhQgb0T-EUej6APZOEIIFMIXy-Qo8suohFB31MQ8Yfs4NbDBbjUuK1dm9poPK9TNHJYi1LmeV9yFZW7PGDnAVdPRc8Bfn3G_z-YHOF4oWZDkwlpDzJEnv0XpVyYEvaYWovw2FApRPUzlQ8OMBCXApCo07Yd3A2mNI9LAy51E0B4zV
 新都综合频道,https://guangbo-pull.magcloud.net/guangbo/xdtv.m3u8?sign=5216e5562b22045390a0ba97dbed5f6e&t=1800508995
 无锡移动电视,http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8
 昭化综合,http://live.zhgbtv.cn:3100/hlsram/live0/index.m3u8
@@ -234,12 +229,14 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 枣强综合,http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8
 柯桥新闻综合,https://play-a2.quklive.com/live/1640945211435051.m3u8
 柳河综合,http://stream5.jlntv.cn/lh/sd/live.m3u8
+桐庐综合频道,https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw
 桦甸综合,http://stream10.jlntv.cn/huadian/sd/live.m3u8
 梨树综合,http://stream6.jlntv.cn/ls/playlist.m3u8
 榆树综合频道,http://stream11.jlntv.cn/yushuds/sd/live.m3u8
 武义新闻综合,http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251
 武汉新闻综合,https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
 武进新闻频道,https://live.wjyanghu.com/live/CH1.m3u8
+武进生活频道,https://live.wjyanghu.com/live/CH2.m3u8
 永吉综合频道,http://stream10.jlntv.cn/yongji/sd/live.m3u8
 永川综合频道,https://yypull.cbg.cn/applive/yctv01/playlist.m3u8
 汕尾综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8
@@ -301,11 +298,11 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 石家庄文化娱乐,https://live.sjzntv.cn/rftlive/849ad206f7744df093416f1f546d370a/849ad206f7744df093416f1f546d370a.m3u8
 石家庄新闻综合,https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
 磐石综合,http://stream5.jlntv.cn/ps/sd/live.m3u8
+祁门综合频道,http://file.qmxrmt.com/nmip-media/channellive/channel108622/playlist.m3u8
 福建新闻综合,http://218.104.239.114:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 筠连综合频道,https://play.dameijunlian.cn/live/10004131.m3u8?auth_key=1783733887-0-0-a1440d3435267d785dcbbe1629a42558
 红星,http://120.198.86.186:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 绍兴新闻综合,https://ali-xwl.cztv.com/live/shaoxingds.m3u8
-绥化综合,https://liveplaysr.dbw.cn/lsdream/amzPoBP/1000/live.m3u8
 缙云综合频道,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 自贡文化生活,https://stream.zgm.cn:8088/zgm/6496c2034e887.m3u8?hash=a10c5fbce2d5f6c839e7d1ea14e13cff
 自贡综合频道,https://stream.zgm.cn:8088/zgm/6496c1e950aed.m3u8?hash=c5c10942e0b8bd4e50216fc96961cb93
@@ -318,8 +315,6 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 苏州电影娱乐信息,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
 苏州社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-荆门新闻综合,https://jingmen-live21.cjyun.org/10101/s10101-jmnews.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9bbdf1e961c3ba64dcd8d00f6d5dfff0
-荣县综合,https://play.rongxianwang.net/ydrx/rongxianlive.m3u8?auth_key=1715846517-0-0-69728c58ca3d40f9331a8cf77d985e93
 荣昌综合频道,http://183.64.181.25:40023/rongchang01.m3u8
 营山电视台,https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8
 萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
@@ -376,18 +371,16 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 雅安文化生活,https://play.yunxya.com/channellive/whsh.m3u8
 雅安新闻综合,https://play.yunxya.com/channellive/xinwen.m3u8
 雅安雨城频道,https://m3u8channel-yc.yunxya.com/nmip-media/channellive/channel100103/playlist.m3u8
+雷波综合,https://lbplay.lbxww.gov.cn/Leiboshijie/Leiboshijie.m3u8?auth_key=1702544056-0-0-48584d0e0ebae2ea300c95882210f3ba
 青川综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 青神综合,http://lmt.scqstv.cn/live1/live1.m3u8
 靖宇综合频道,http://stream8.jlntv.cn/jytv/sd/live.m3u8
 靖江新闻综合,http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
 靖远综合频道,https://play.kankanlive.com/live/1756882864967208.m3u8
-马鞍山新闻综合,https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
-马鞍山科教生活,https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
 驻马店新闻综合,https://p2hs.vzan.com/slowlive/856224149274600377/live.m3u8
 驻马店科教频道,https://p2hs.vzan.com/slowlive/321018633543177423/live.m3u8
 麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
 黑水新闻综合,http://live.schstv.com:90/live/xwzh.m3u8
-黑河新闻综合,https://liveplaysr.dbw.cn/lsdream/86qwqcs/1024/live.m3u8
 黔江综合频道,https://yypull.cbg.cn/applive/qjpd1/playlist.m3u8
 龙井综合,http://stream8.jlntv.cn/ljtv/sd/live.m3u8
 龙泉新闻综合,http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
