@@ -22,6 +22,7 @@ from collections import defaultdict
 
 UPSTREAMS = [
     "https://iptv.445569.xyz/live.m3u",
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
 ]
 # 只保留这三类国内台，其余（体育/影视/动漫/港澳台/外语等）一律丢弃
 KEEP_GROUPS = ("央视频道", "卫视频道", "地方频道")
@@ -269,7 +270,7 @@ def main():
     stamp = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
     header = (
         f"#EXTM3U\n"
-        f"# 每日自动剔除失效线路生成，仅保留央视/卫视/地方国内台，来源 iptv.445569.xyz/live.m3u\n"
+        f"# 每日自动剔除失效线路生成，仅保留央视/卫视/地方国内台，多上游合并自动清洗\n"
         f"# 生成时间(北京时间): {stamp}  频道 {len(kept)}  线路 {total_kept}  "
         f"延迟 {limit_txt}  线路保持源顺序\n"
     )
