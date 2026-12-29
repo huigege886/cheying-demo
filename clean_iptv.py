@@ -3,7 +3,7 @@
 每天定时拉取国内直播源，只保留【央视/卫视/地方】国内台，
 并发探测剔除失效线路；不按延迟过滤、不按延迟排序，线路保持源里的原始先后顺序；
 输出按「央视频道 -> 卫视频道 -> 地方频道」分组，组内央视按频道号、其余按名称排序。
-格式保持 名称,URL + #genre# 分组（车影 App / M3UParser 原生兼容）。
+格式为标准 M3U（#EXTINF + group-title 分组），任何 M3U 解析器均可直接解析。
 
 用法:
     python3 clean_iptv.py                              # 读默认上游，输出到默认路径
@@ -261,11 +261,12 @@ def main():
         keys = sorted([k for k in kept if k[0] == grp], key=sort_key)
         if not keys:
             continue
-        out_lines.append(f"{grp},#genre#")
         for key in keys:
             name = key[1]
             for url, _ in kept[key]:
-                out_lines.append(f"{name},{url}")
+                # 标准 M3U：#EXTINF 行携带分组属性，正文为纯 URL，任何 M3U 解析器都能吃。
+                out_lines.append(f'#EXTINF:-1 tvg-id="{name}" group-title="{grp}",{name}')
+                out_lines.append(url)
 
     stamp = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
     header = (
